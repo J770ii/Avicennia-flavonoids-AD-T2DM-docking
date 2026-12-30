@@ -1,0 +1,8 @@
+"Target","Most_favorable_flavonoid","Flavonoid_score","Most_favorable_reference_drug","Drug_score","Delta","Flavonoid_more_favorable_or_equal"
+"NFKB1","Kaempferol.3.O.glucuronide",-7.7,"Donepezil",-6.9,-0.8,TRUE
+"RELA","Quercetin.3.O.glucoside",-7.6,"Donepezil",-7.5,-0.0999999999999996,TRUE
+"TNFRSF1B","Kaempferol.3.O.glucuronide",-6.9,"Donepezil",-7.1,0.199999999999999,FALSE
+"CDK5","Quercetin.3.O.glucoside",-9.4,"Donepezil",-8.2,-1.2,TRUE
+"GSK3B","Kaempferol.3.O.glucuronide",-8.4,"Donepezil",-8.5,0.0999999999999996,FALSE
+"HMOX1","Kaempferol.3.O.glucuronide",-8.5,"Donepezil",-8,-0.5,TRUE
+"MAP2K3","Kaempferol",-9.5,"Donepezil",-8.8,-0.699999999999999,TRUE
