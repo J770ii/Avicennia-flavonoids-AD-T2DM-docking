@@ -1,5 +1,5 @@
-"Target","Quercetin-3-O-hexoside","Kaempferol-3-O-glucuronide","Donepezil","Kaempferol-3-O-glucoside","Pioglitazone","Quercetin","Kaempferol","Memantine","Ibuprofen","Metformin"
-"CDK5",-8.5,-8.4,-8.2,-8.2,-8,-6.6,-6.5,-6.3,-6.1,-4.7
-"GSK3B",-8.6,-8.4,-8.5,-8.4,-7.8,-7.5,-7.8,-3.7,-4.9,-4.3
-"HMOX1",-7.4,-8.5,-8,-7.9,-7.6,-7.8,-7.6,-6.3,-6.6,-4.8
-"MAP2K3",-7.8,-7.9,-8.8,-8.8,-8.5,-8.9,-9.5,-5.8,-7.2,-4.6
+"Target","Quercetin.3.O.hexoside","Kaempferol.3.O.glucuronide","Donepezil","Kaempferol.3.O.glucoside","Pioglitazone","Quercetin","Kaempferol","Memantine","Ibuprofen","Metformin","Q3Glc"
+"CDK5",-8.5,-8.4,-8.2,-8.2,-8,-6.6,-6.5,-6.3,-6.1,-4.7,-8.6
+"GSK3B",-8.6,-8.4,-8.5,-8.4,-7.8,-7.5,-7.8,-3.7,-4.9,-4.3,NA
+"HMOX1",-7.4,-8.5,-8,-7.9,-7.6,-7.8,-7.6,-6.3,-6.6,-4.8,NA
+"MAP2K3",-7.8,-7.9,-8.8,-8.8,-8.5,-8.9,-9.5,-5.8,-7.2,-4.6,NA

@@ -59,3 +59,10 @@ MIT License (see LICENSE)
 
 Jalal Shegofte — Shegoftejalal@gmail.com
 Department of Biology, Faculty of Basic Science, University of Sistan and Baluchestan, Zahedan, Iran.
+
+## Update (final revision)
+
+- CDK5 x Q3Glc updated to **-8.6 kcal/mol** (final repeated CB-Dock3 run; see Methods).
+- Q3Glc = isoquercitrin (quercetin-3-O-glucoside, CID 5280804).
+- Table_Overall and Table_Summary recomputed accordingly.
+- Figure S3 regenerated with CDK5 Delta = -0.4 kcal/mol.
